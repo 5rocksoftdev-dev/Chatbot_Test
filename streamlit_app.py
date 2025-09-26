@@ -130,7 +130,7 @@ def main():
         tools.append(search_web())
 
         # LLM 설정
-        llm = ChatOpenAI(model_name="gpt-4o-mini", temperature=0)
+        llm = ChatOpenAI(model_name="gpt-4o", temperature=0)
 
         prompt = ChatPromptTemplate.from_messages(
             [
